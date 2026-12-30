@@ -19,35 +19,42 @@ a{color:#2F5FB3}footer{margin-top:34px;border-top:1px solid var(--rule);padding-
 </style></head><body><main class="sheet">
 <header><a class="brand" href="index-en.html">LikeAgenda</a><nav><a href="index-en.html">Home</a> <a href="privacy-en.html" aria-current="page">Privacy</a> <a href="support-en.html">Support</a> <a href="privacy.html" hreflang="it">Italiano</a></nav></header>
 
-<h1>Privacy policy</h1><p class="muted">Last updated: December 21, 2026</p>
-<p>LikeAgenda is an iPad and iPhone app developed by Davide De Rubeis ("the developer"), the data controller. This policy explains what data the app uses and how.</p>
+<h1>Privacy policy</h1><p class="muted">Last updated: December 30, 2026 (version 1.1)</p>
+<p>LikeAgenda is an iPhone, iPad and Mac app developed by Davide De Rubeis ("the developer"), the data controller. This policy explains what data the app uses and how.</p>
 <div class="box"><ul>
 <li><strong>The developer collects no data.</strong> The app has no servers of its own, requires no account and contains no advertising, analytics or tracking.</li>
 <li>Your content stays <strong>on your device</strong> and in the Apple services you choose.</li>
-<li>Handwriting recognition, business card reading and dictation happen <strong>on the device</strong> (dictation via Apple only with your consent).</li></ul></div>
+<li>Handwriting recognition, business card reading and dictation happen <strong>on the device</strong> (dictation via Apple only with your consent).</li>
+<li>Audio recordings and the contents of the Vault are <strong>encrypted on the device</strong>.</li></ul></div>
 <h2>Data processed on your device</h2>
 <table><tr><th>Data</th><th>Purpose</th><th>Where it stays</th></tr>
 <tr><td>Planner pages (handwriting, text, sticky notes, photos, attachments, settings)</td><td>Show and save your planner</td><td>In the app's storage on your device</td></tr>
 <tr><td>Calendars and events <em>(only with your permission)</em></td><td>Show, create and edit events on the page</td><td>In the iOS calendars you set up</td></tr>
 <tr><td>Reminders <em>(only with your permission)</em></td><td>Create and show reminders</td><td>In the iOS Reminders app</td></tr>
-<tr><td>Camera <em>(only with your permission, when you use it)</em></td><td>Scan business cards</td><td>The image stays in the app; text is read on device (Apple Vision)</td></tr>
+<tr><td>Camera <em>(only with your permission, when you use it)</em></td><td>Scan business cards and take photos to attach to pages (on the Mac with the webcam)</td><td>The image stays in the app and is not saved to your photo library; business card text is read on device (Apple Vision)</td></tr>
 <tr><td>Photos and files <em>(only the ones you pick)</em></td><td>Add photos, images and PDFs to pages or to Contacts book</td><td>In the app on your device</td></tr>
 <tr><td>Microphone and speech recognition <em>(only with your permission)</em></td><td>Turn a voice note into text, a reminder or an event</td><td>On device. Only if the device has no Italian model and <strong>you allow it</strong>, the audio is sent to Apple for transcription (revocable in Settings ▸ Privacy). Voice-note audio is not saved and is never received by the developer</td></tr>
-<tr><td>Audio recordings <em>(only when you start “Record audio”)</em></td><td>Play back a meeting or lesson linked to what you wrote</td><td>In the app's storage on your device and in backups you create. Never sent to the developer or third parties; delete them anytime</td></tr>
-<tr><td>Face ID / Touch ID <em>(only if you turn on the lock)</em></td><td>Protect opening the app</td><td>Recognition is handled by iOS: the app only receives the result (unlocked or not), never biometric data</td></tr>
+<tr><td>Audio recordings <em>(only when you start “Record audio”)</em></td><td>Play back a meeting or lesson linked to what you wrote</td><td>In the app's storage on your device, <strong>encrypted</strong> (AES-256-GCM, with a key kept in the device keychain and never synced), and in backups you create: a backup with recordings always requires a password. They are not added to your photo library and are never sent to the developer or third parties; delete them anytime</td></tr>
+<tr><td>Vault and secret notes <em>(only if you use them)</em></td><td>Protect recordings, notes, writing and objects with a PIN or passphrase</td><td>Encrypted on the device (AES-256-GCM, key derived from your PIN); only you keep the recovery key. The developer cannot open them or recover the PIN</td></tr>
+<tr><td>Mood of the day <em>(only if you turn it on)</em></td><td>Record how you feel and see statistics</td><td>On the device and in backups you create</td></tr>
+<tr><td>Face ID / Touch ID <em>(only if you turn it on)</em></td><td>Protect opening the app and the Vault</td><td>Recognition is handled by iOS: the app only receives the result (unlocked or not), never biometric data</td></tr>
 <tr><td>Contacts <em>(only when you confirm)</em></td><td>Save a business card to iOS Contacts</td><td>In iOS Contacts</td></tr>
 <tr><td>Photo library (add-only)</td><td>Save an exported page as an image</td><td>In your photo library</td></tr>
 <tr><td>Notifications <em>(only if you turn them on)</em></td><td>Daily summary and writing reminder</td><td>Local notifications generated on the device</td></tr></table>
 <p>Where available, the app may use Apple Intelligence models <strong>on device</strong> to understand voice notes; no data is sent to the developer.</p>
-<h2>iCloud sync (optional)</h2>
-<p>If you turn on sync, your pages are stored in <strong>your private iCloud database</strong> (Apple CloudKit) so you can see them on your other devices. The developer cannot access it. You can turn it off at any time and delete the iCloud copy from the app. Events follow your iOS calendar and are not copied.</p>
+<h2>iCloud</h2>
+<p>In this version the app <strong>does not sync</strong> your pages with iCloud: they stay on the device and move to another device only through the backups and shares you make. If your device backs up to iCloud or a computer, the system may include the app's data according to Apple's settings.</p>
+<h2>Update check</h2>
+<p>At most once a day the app asks Apple's App Store for the latest version of LikeAgenda, to tell you when a new one is available. Only the app's public identifier is sent, no personal data. You can turn it off in Settings ▸ Updates.</p>
+<h2>Image search on the internet (optional)</h2>
+<p>If you turn on “Search images on the internet”, the app opens Safari on DuckDuckGo image search with the words you type. The words go only to the search engine, under its policy; the app does not keep them and the developer does not receive them.</p>
 <h2>Link previews</h2>
 <p>When you attach a link to a page, the app connects <strong>directly to that website</strong> (as a browser would) to fetch its title and preview image. The website may therefore see your device's IP address, under its own policy. Opening the link uses your default browser.</p>
 <h2>Backup, export and sharing</h2>
 <p>Backups, PDFs and images are created <strong>only when you ask</strong> and saved or sent where you choose (Files, AirDrop, Mail, WhatsApp, Telegram, etc.). Shared pages may carry the line "Shared with LikeAgenda", which you can turn off. With a password the backup is encrypted with AES-256-GCM; without one the file is not encrypted: keep it somewhere safe.</p>
 <h2>Apple services</h2><p>Data handled by iCloud, Calendar, Reminders, Contacts and Photos is processed by Apple under its privacy policy.</p>
 <h2>Children</h2><p>The app collects no data from any user, including children.</p>
-<h2>Your rights</h2><p>You can revoke permissions at any time (iOS Settings ▸ LikeAgenda), turn off sync and delete all data by deleting the app. Since the developer holds none of your data, there is nothing to access, correct or delete on the developer's side. For any question, write to the contact below.</p>
+<h2>Your rights</h2><p>You can revoke permissions at any time (on iPhone and iPad: Settings ▸ LikeAgenda; on the Mac: System Settings ▸ Privacy & Security) and delete all data from the app (Settings ▸ Data) or by deleting the app. Since the developer holds none of your data, there is nothing to access, correct or delete on the developer's side. For any question, write to the contact below.</p>
 <h2>Changes</h2><p>Any change will be published on this page with the new date.</p>
 <h2>Contact</h2><p>Controller: Davide De Rubeis — <a href="mailto:davide@nolotech.it">davide@nolotech.it</a></p>
 
